@@ -1,26 +1,21 @@
-// Badwenma — Firebase setup
-// 1. Replace the placeholder values below with your Firebase web app config.
-// 2. Keep this file separate from index.html so Firebase setup stays organized.
-// 3. Do not put private server credentials or service-account keys in this file.
-
+// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-import { getAuth } from "firebase/auth";
-import { getFirestore } from "firebase/firestore";
-import { getStorage } from "firebase/storage";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
 
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDfDzNgEMzbunpQMry7xQgQPKHr0Zwh6wQ",
-  authDomain: "badwenma-7a0d0.firebaseapp.com",
-  projectId: "badwenma-7a0d0",
-  storageBucket: "badwenma-7a0d0.firebasestorage.app",
-  messagingSenderId: "928258647976",
-  appId: "1:928258647976:web:d5f93021adc583a5dc5f9d"
+  apiKey: "AIzaSyDXkVApDLcEIEBD-tBXMVlXUHUis-4FGvI",
+  authDomain: "badwenmaa.firebaseapp.com",
+  projectId: "badwenmaa",
+  storageBucket: "badwenmaa.firebasestorage.app",
+  messagingSenderId: "1071540373034",
+  appId: "1:1071540373034:web:8a3c7877f7f7a183e6e553",
+  measurementId: "G-1GNPK34TXX"
 };
 
+// Initialize Firebase
 const app = initializeApp(firebaseConfig);
-
-export const auth = getAuth(app);
-export const db = getFirestore(app);
-export const storage = getStorage(app);
-
-export default app;
+const analytics = getAnalytics(app);
